@@ -12,7 +12,7 @@
 |10|Chinmay|402|01FE23BME071|https://youtu.be/Dw1vx1gxEks?si=8J6lENMyT7PsBoS1|1.Battery housing. 2.AAA Batteries. 3.Rotating motor magnet. 4.Paper cup. 5.J coloured markers. 6.Tape. 7.Sticky dots. |Spirograph| By using the above materials we can perform the project of circle drawings on the paper. It is movable.|
 |11|Srushit|474|01FE23BBT046|https://youtu.be/bUO4_oLR0D0?si=hzbV9MYp8cJ4f9t-|1.Arduino UNO. 2.CNC shield. 3.Stepper motors. 4.Acrylic sheets or Cardboard. 5.Paper & pen. 6. M3 & M4 nuts & bolts. |Spirograph| Arduino compatible for ease of programming. AA battery power for cost and availability. Stepper motors for accurate motion.3D Printed for ease of customization. Pen plotting with Turtle graphics for interesting output.|
 |12|Srushit|474|01FE23BBT046|https://youtu.be/rsgMDhodtPg?si=N1CD9IMUwMHqq4oW|1.Ball bearing caster. 2.Chassis 3.Whells. 4.Stepper bracket. 5.Pen holder. 6.Pen collar. 7.Digital multi-meter. 8.Hot glue gun. |Robot| These patterns can range from simple to complicated and harmonious to chaotic. No matter what type of pattern we encounter, these geometric figures have intrigued so much that and we have developed a fond appreciation of the underlying mathematics behind these. In this project we hope to develop a machine to make beautiful patterns and discover the relation between mathematics and art through patterns. We will also discover how wildly different some figures can be by barely modifying the initial parameters of the system.| 
-|13|Srushit|474|01FE23BBT046|
+
 
 
 
